@@ -33,6 +33,8 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 2 dic: /minimo on|off (set.minUp, spento di partenza) in doOpen: entrate sotto 10 $ alzate a ~10,60 $ solo se il rischio resta ≤ rischio
+  normale del conto, tetto libero e margine; non per PiramidBoost. Nato da Pippo (92 $) che saltava SOL il 1° dic in modalità ribasso.
 - 27 nov: ricerca 119 (griglia-lighter-119.js): griglia da sola, commissioni 0 come Lighter. NON PASSA: BTC −1,5%/anno 2023-26 con
   discesa 43%, ETH/SOL peggio. Tema griglia chiuso.
 - 27 nov: ricerca 118 (griglia-118.js): griglia BTC con stop solo col bot fermo. NON PASSA: +33%/anno 2018-22 ma +2% 2023-26 (−4% a taker);
@@ -41,5 +43,3 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   2022 −6/−7%. Parametri di oggi vicini a quelli scelti, solo più fortunati nel 2022-26. Bot invariato.
 - 27 nov: ricerca 116 (solidita-116.js): 92/92 partenze di 12 mesi in guadagno, batte entrate a caso 199/200. Parametri di oggi 1° su 81 nel
   2022-26 ma 67° nel 2018-21: scelti nel 2021 → 47%/anno, disc. 32%. Aspettativa realistica 50-70%/anno, disc. 25-32%. Bot invariato.
-- 27 nov: ricerca 115 (solidita-115.js): solidità. Parametri ±20%, costi ×2-3, ritardi, 5 monete mai usate: sempre in guadagno, ma nel
-  2023-26 i parametri sono al picco e fuori da BTC/ETH/SOL rende 5-22%/anno. Monte Carlo 1 anno: discesa 1 su 100 = 36%. Soglie proposte a Gigi.
