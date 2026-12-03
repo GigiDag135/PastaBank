@@ -1,0 +1,18 @@
+BASE 2018-22 107.9% disc 29.3% rapp 3.68 (349 op) | 2023-26 147.2% disc 18.9% rapp 7.78 (271 op)
+
+A (p 0.9698)
+  2018-22: 103.2% disc 25.9% rapp 3.98 (297 op) · costi×2 rapp 3.37 vs 3.05 · criteri ✗✓✓✓
+  2023-26: 82.2% disc 17.5% rapp 4.70 (238 op) · costi×2 rapp 3.35 vs 6.11 · dal 28 ago 2026: base -18.9% → -12.4% · criteri ✗✗✓✗
+
+B (p 0.9990)
+  2018-22: 55.4% disc 18.8% rapp 2.94 (237 op) · costi×2 rapp 2.08 vs 3.05 · criteri ✗✗✓✗
+  2023-26: 31.8% disc 19.1% rapp 1.66 (160 op) · costi×2 rapp 1.41 vs 6.11 · dal 28 ago 2026: base -18.9% → -8.3% · criteri ✗✗✗✗
+
+C (p 0.5436)
+  2018-22: 107.7% disc 29.3% rapp 3.67 (357 op) · costi×2 rapp 3.04 vs 3.05 · criteri ✗✓✓✗
+  2023-26: 146.6% disc 18.9% rapp 7.75 (277 op) · costi×2 rapp 6.08 vs 6.11 · dal 28 ago 2026: base -18.9% → -18.9% · criteri ✗✓✓✗
+
+Holm:
+  C: p 0.5436 soglia 0.0167 · criteri ✗ → NON PASSA
+  A: p 0.9698 soglia 0.0250 · criteri ✗ → NON PASSA
+  B: p 0.9990 soglia 0.0500 · criteri ✗ → NON PASSA
