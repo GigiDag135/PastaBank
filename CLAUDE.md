@@ -33,6 +33,8 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 3 dic: ricerca 176 (HyperSpeedUp, fasi orso, con GPT; regole-176.md scritte prima). Orso = BTC < media 200 e media in discesa. Base: orso +43%/a (2018-22) e +62%/a (2023-26).
+  H1 rischio long 0,4% in orso, H2 short di ribasso anche in orso, H4 uscita a tempo, H5 freno -15% dal massimo: NESSUNA PASSA (meno discesa ma rapporto peggiore). Bot invariato.
 - 2 dic: /minimo on|off (set.minUp, spento di partenza) in doOpen: entrate sotto 10 $ alzate a ~10,60 $ solo se il rischio resta ≤ rischio
   normale del conto, tetto libero e margine; non per PiramidBoost. Nato da Pippo (92 $) che saltava SOL il 1° dic in modalità ribasso.
 - 27 nov: ricerca 119 (griglia-lighter-119.js): griglia da sola, commissioni 0 come Lighter. NON PASSA: BTC −1,5%/anno 2023-26 con

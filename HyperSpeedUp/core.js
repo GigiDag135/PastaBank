@@ -180,6 +180,8 @@ function manageOnBar(B, pos, bar, sigVal, o) {
     closePart(B, pos, pos.entry + pos.side * pos.ex.part.r * pos.slD, bar.t + 900000, pos.ex.part.frac, o);
     if (pos.ex.part.be) { const b = pos.entry * (1 + pos.side * (o.feeIn + o.fee)); if (L ? b > pos.sl : b < pos.sl) { pos.sl = b; pos.beDone = true; } }
   }
+  // HyperSpeedUp (ricerca 176, H4): uscita a tempo facoltativa; o.uscitaTempo(pos, bar) decide (pos._mx = miglior prezzo toccato)
+  if (o.uscitaTempo) { pos._mx = L ? Math.max(pos._mx || pos.entry, bar.h) : Math.min(pos._mx || pos.entry, bar.l); if (o.uscitaTempo(pos, bar)) return closePos(B, pos, bar.c * (1 - pos.side * o.slip), bar.t + 900000, "Uscita a tempo", o); }
   if (pos.ex.opp && sigVal === -pos.side) return closePos(B, pos, bar.c * (1 - pos.side * o.slip), bar.t + 900000, "Segnale opposto", o);
   if (pos.ex.tr) {
     if (L) { pos.best = Math.max(pos.best, bar.h); pos.sl = Math.max(pos.sl, pos.best - pos.trD); }
@@ -324,6 +326,7 @@ function pyrBar(B, c, C, i, o, py) {
     const px = C.o[i + 1] * (1 + P.side * o.slip), stop = pyrStop(P, n, py);
     if (P.side > 0 ? px <= stop : px >= stop) continue;     // il prezzo è già tornato sotto lo stop delle aggiunte
     let qty = (P.qty0 || P.qty) * py.size;
+    if (o.pyrMul) qty *= o.pyrMul(B);   // HyperSpeedUp 176-H5: facoltativo
     const free = B.balance - B.positions.reduce((a, p) => a + p.margin, 0);
     if (qty * px / P.lev > free * 0.95) qty = Math.max(0, free * 0.95 * P.lev / px);
     if (qty * px < o.minNotional) continue;
@@ -384,7 +387,7 @@ function backtestMulti(data, strats, opt, extras) {
     }
     if (B.balance > peak) peak = B.balance; const dd = (peak - B.balance) / peak; if (dd > mdd) mdd = dd;
     // solo per le prove: discesa del conto marcato a mercato ed esposizione massima
-    if (o.mtm) { for (const c of here) LP[c] = data[c].c[idx[c]]; const eq = equity(B, LP); if (eq > pkM) pkM = eq; const d2 = (pkM - eq) / pkM; if (d2 > mddM) mddM = d2; const ex = B.positions.reduce((a, p) => a + p.qty * (LP[p.coin] || p.entry), 0) / eq; if (ex > expM) expM = ex; }
+    if (o.mtm) { for (const c of here) LP[c] = data[c].c[idx[c]]; const eq = equity(B, LP); if (eq > pkM) pkM = eq; B._eq = eq; B._pkM = pkM;   /* HyperSpeedUp 176-H5: conto con le posizioni valutate e suo massimo */ const d2 = (pkM - eq) / pkM; if (d2 > mddM) mddM = d2; const ex = B.positions.reduce((a, p) => a + p.qty * (LP[p.coin] || p.entry), 0) / eq; if (ex > expM) expM = ex; }
     for (const c of here) {
       const C = data[c], i = idx[c]; if (i + 1 >= C.t.length) continue;
       let rk = null;

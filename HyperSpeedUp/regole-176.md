@@ -24,3 +24,11 @@ Si decide alla chiusura e vale dal giorno dopo. Rialzo = tutto il resto.
 5. Holm sulle ipotesi provate: p < 0,05 (bootstrap a blocchi di 20 giorni sulla differenza dei rendimenti giornalieri nei giorni di orso, i due periodi insieme).
 6. H2: almeno 30 short in più nei giorni di orso, sennò inconcludente.
 Solo le ipotesi promosse si possono combinare, come prova nuova.
+
+## Round 2 (scritto prima dei numeri, 3 dic 2026, proposta di GPT dopo che H1-H4 non sono passate)
+Diagnosi: la discesa massima 2018-22 (29,3%) va dal 25 lug al 12 nov 2018, tutta in orso; quella 2023-26 (18,9%) dal 28 ago al 6 nov 2026, fuori dall'orso.
+- H5 · freno sulla discesa del conto: conto valutato a ogni candela (posizioni comprese) e suo massimo. Quando il conto è almeno −15% dal massimo,
+  le operazioni NUOVE e le aggiunte di PiramidBoost hanno rischio dimezzato (0,8% → 0,4%) finché il conto non fa un nuovo massimo. Le posizioni aperte non cambiano.
+  Soglia 15% fissa, nessuna ottimizzazione dopo.
+Passa se: discesa massima ridotta almeno del 20% relativo (nel periodo dove avviene, e non peggiore nell'altro); rendimento totale perso al massimo 5 punti;
+nel 2023-26 perso al massimo 2 punti; con costi doppi il vantaggio resta. Ipotesi unica del round: nessuna correzione per test multipli oltre al round 1 già fallito.

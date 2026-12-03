@@ -1,0 +1,18 @@
+BASE 2018-22: tutto 107.9% disc 29.3% · orso 42.9% disc.orso 29.3% · rialzo 170.0% · short in orso 79 | 2023-26: tutto 147.2% disc 18.9% · orso 61.9% disc.orso 16.9% · rialzo 176.8% · short in orso 31
+
+H1  (p bootstrap 0.7621, diff media giornaliera orso -1.22 pb)
+  2018-22: tutto 90.7% (-17.2) disc 21.0% · orso 38.5% (-4.5) disc.orso 21.0% · rialzo 138.5% (-31.5) · costi×2 orso -1.9 · short orso 79 · criteri ✓✓✗✓✓
+  2023-26: tutto 122.8% (-24.4) disc 17.4% · orso 50.0% (-11.8) disc.orso 14.7% · rialzo 147.6% (-29.2) · costi×2 orso -6.9 · short orso 31 · criteri ✗✓✗✓✓
+
+H2  (p bootstrap 0.1000, diff media giornaliera orso 4.05 pb)
+  2018-22: tutto 128.5% (+20.6) disc 23.4% · orso 79.9% (+36.9) disc.orso 23.4% · rialzo 170.0% (+0.0) · costi×2 orso +32.2 · short orso 82 · criteri ✓✓✓✓✗
+  2023-26: tutto 144.7% (-2.5) disc 18.9% · orso 54.2% (-7.6) disc.orso 16.9% · rialzo 176.8% (-0.0) · costi×2 orso -7.9 · short orso 41 · criteri ✗✓✗✗✗
+
+H4  (p bootstrap 0.6738, diff media giornaliera orso -0.47 pb)
+  2018-22: tutto 100.3% (-7.5) disc 28.0% · orso 38.7% (-4.2) disc.orso 28.0% · rialzo 158.9% (-11.1) · costi×2 orso -3.5 · short orso 78 · criteri ✗✗✗✗✓
+  2023-26: tutto 133.4% (-13.8) disc 18.0% · orso 64.0% (+2.1) disc.orso 17.0% · rialzo 156.5% (-20.3) · costi×2 orso +1.5 · short orso 31 · criteri ✗✗✗✓✓
+
+Holm:
+  H2: p 0.1000 soglia 0.0167 ✗ · criteri di periodo ✗ → NON PASSA
+  H4: p 0.6738 soglia 0.0250 ✗ · criteri di periodo ✗ → NON PASSA
+  H1: p 0.7621 soglia 0.0500 ✗ · criteri di periodo ✗ → NON PASSA

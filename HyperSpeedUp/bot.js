@@ -11,9 +11,9 @@ function prova(from,to,o){o=o||{};
   const coins=(o.coins||COINS).filter(c=>FULL[c].t[0]+200*DAY<from),d={};for(const c of coins)d[c]=taglia(FULL[c],from-400*DAY,to);
   const weak=(c,t)=>Core.rsRanks(Object.fromEntries(coins.map(x=>[x,Dd[x]])),t,Core.RS.lbs)[c]===coins.length-1;
   const strats=(o.strats||BASE).concat([Object.assign({},kelS,{id:"kelSR",smart:false,noRs:true})]).concat(o.extra||[]);
-  const gate=(c,s,t,dir,B)=>(s.id==="kelSR"&&!(giu(t)&&weak(c,t)))||(o.gate?o.gate(c,s,t,dir,B,{giu,weak}):false);
+  const gate=(c,s,t,dir,B)=>(s.id==="kelSR"&&!(giu(t)&&weak(c,t))&&!(o.kelSRanche&&o.kelSRanche(c,t)&&weak(c,t)))||(o.gate?o.gate(c,s,t,dir,B,{giu,weak}):false);
   const ex=o.extras?Object.fromEntries(coins.map(c=>[c,o.extras(c,d[c])])):undefined;
-  const r=Core.backtestMulti(d,strats,Object.assign({maxPos:4,maxLev:40,rs:{lbs:Core.RS.lbs,top:1},start:1000,fromT:from,pyr:Core.PYR,hyb:true,mtm:true,risk:0.008,riskCap:0.04,gate,coinMul:(c,t,s,dir)=>(dir>0&&giu(t)?RIB.longMul:1)*(o.mul?o.mul(c,t,s,dir):1)},o.opt||{}),ex);
+  const r=Core.backtestMulti(d,strats,Object.assign({maxPos:4,maxLev:40,rs:{lbs:Core.RS.lbs,top:1},start:1000,fromT:from,pyr:Core.PYR,hyb:true,mtm:true,risk:0.008,riskCap:0.04,gate,coinMul:(c,t,s,dir,B)=>(dir>0&&giu(t)?RIB.longMul:1)*(o.mul?o.mul(c,t,s,dir,B):1)},o.opt||{}),ex);
   let pk=1000,mdd=0;for(const[,v]of r.curveM){if(v>pk)pk=v;mdd=Math.max(mdd,1-v/pk);}
   const anni=(to-from)/(365.25*DAY),cagr=(Math.pow(Math.max(r.book.balance,1)/1000,1/anni)-1)*100,H=r.book.history.filter(x=>x.by!=="piramide");
   return{fin:r.book.balance,cagr,mdd:mdd*100,mar:cagr/(mdd*100),H,tutte:r.book.history,curve:r.curveM};}
