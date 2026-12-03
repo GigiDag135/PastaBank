@@ -33,6 +33,8 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 3 dic: ricerca 178 (con GPT): gli short attuali (kelS/kelSR) hanno il filtro «volatilità bassa» e nei crolli si spengono. S1 Keltner 1h short senza filtro (con BTC < media 50 in discesa):
+  dal 28 ago 2026 +0,8% invece di −18,9%, ma 2023-26 discesa 28% e +0,8R senza la migliore operazione. S2 Momentum 4h short: debole. NESSUNA PASSA. Bot invariato.
 - 3 dic: ricerca 177 (con GPT): da fine ago 2026 −19% = ~25 stop long di fila nel laterale BTC 81-85k di ottobre + nessuno short nel crollo di novembre.
   A pausa 7 g dopo 3 stop, B filtro laterale (ER30 < 0,20), C short con SMA50 in discesa, D stop 2,5 ATR con volatilità alta: NESSUNA PASSA (A e B salvano l'autunno ma tagliano i grandi trend). Bot invariato.
 - 3 dic: ricerca 176 (HyperSpeedUp, fasi orso, con GPT; regole-176.md scritte prima). Orso = BTC < media 200 e media in discesa. Base: orso +43%/a (2018-22) e +62%/a (2023-26).

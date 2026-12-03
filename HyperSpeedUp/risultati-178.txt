@@ -1,0 +1,13 @@
+BASE 2018-22 107.9%/29.3% rapp 3.68 | 2023-26 147.2%/18.9% rapp 7.78
+
+S1 (p 0.2537, short nuovi in totale 377)
+  2018-22: 128.6%/32.9% rapp 3.91 · short nuovi 169, somma 67.6R (senza il migliore 37.3R), vinti 28% · costi×2 rapp 3.17 vs 3.05 · criteri ✗✓✗✓✓
+  2023-26: 147.5%/28.4% rapp 5.20 · short nuovi 208, somma 17.8R (senza il migliore 0.8R), vinti 25% · costi×2 rapp 3.70 vs 6.11 · dal 28 ago 2026: -18.9% → 0.8% · criteri ✗✓✗✗✓
+
+S2 (p 0.8190, short nuovi in totale 139)
+  2018-22: 87.7%/30.5% rapp 2.87 · short nuovi 69, somma 10.3R (senza il migliore -4.3R), vinti 26% · costi×2 rapp 2.37 vs 3.05 · criteri ✗✗✗✗✗
+  2023-26: 150.3%/19.0% rapp 7.90 · short nuovi 70, somma 19.8R (senza il migliore 13.5R), vinti 33% · costi×2 rapp 6.04 vs 6.11 · dal 28 ago 2026: -18.9% → -8.5% · criteri ✗✓✗✗✓
+
+Holm:
+  S1: p 0.2537 soglia 0.0250 · criteri ✗ → NON PASSA
+  S2: p 0.8190 soglia 0.0500 · criteri ✗ → NON PASSA
