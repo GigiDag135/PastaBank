@@ -33,6 +33,8 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 3 dic: ricerca 179 (con GPT): interruttori automatici. T1 short da crollo solo se la sua ombra di 30 g è in guadagno, T2 filtro laterale solo con i long di 30 g sotto −5R.
+  NESSUNA PASSA (T1 si accende tardi: autunno 2026 −19%; T2 aiuta nel 2023-26 ma peggiora il 2018-22). Bot invariato.
 - 3 dic: ricerca 178 (con GPT): gli short attuali (kelS/kelSR) hanno il filtro «volatilità bassa» e nei crolli si spengono. S1 Keltner 1h short senza filtro (con BTC < media 50 in discesa):
   dal 28 ago 2026 +0,8% invece di −18,9%, ma 2023-26 discesa 28% e +0,8R senza la migliore operazione. S2 Momentum 4h short: debole. NESSUNA PASSA. Bot invariato.
 - 3 dic: ricerca 177 (con GPT): da fine ago 2026 −19% = ~25 stop long di fila nel laterale BTC 81-85k di ottobre + nessuno short nel crollo di novembre.
@@ -47,5 +49,3 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   insieme al bot peggiora il rapporto nel 2023-26. Bot invariato.
 - 27 nov: ricerca 117 (walkforward-117.js): parametri scelti ogni anno sui 3 anni prima → efficienza 58-59%, 56-60%/anno nel 2021-26,
   2022 −6/−7%. Parametri di oggi vicini a quelli scelti, solo più fortunati nel 2022-26. Bot invariato.
-- 27 nov: ricerca 116 (solidita-116.js): 92/92 partenze di 12 mesi in guadagno, batte entrate a caso 199/200. Parametri di oggi 1° su 81 nel
-  2022-26 ma 67° nel 2018-21: scelti nel 2021 → 47%/anno, disc. 32%. Aspettativa realistica 50-70%/anno, disc. 25-32%. Bot invariato.

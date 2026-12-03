@@ -1,0 +1,13 @@
+
+T1 (p 0.3784)
+  2018-22: 126.7%/31.3% rapp 4.05 (421 op, short da crollo 79 = 53.0R) · costi×2 rapp 3.34 vs 3.05 · criteri ✗✓✗✓
+  2023-26: 128.6%/21.7% rapp 5.92 (358 op, short da crollo 88 = -24.7R) · costi×2 rapp 4.38 vs 6.11 · dal 28 ago 2026: -18.9% → -19.0% · criteri ✗✗✗✗
+
+T2 (p 0.8160)
+  2018-22: 95.9%/26.9% rapp 3.57 (337 op) · costi×2 rapp 2.98 vs 3.05 · giorni filtro acceso 24 · criteri ✗✗✓✗
+  2023-26: 148.9%/16.9% rapp 8.82 (262 op) · costi×2 rapp 6.85 vs 6.11 · dal 28 ago 2026: -18.9% → -15.7% · giorni filtro acceso 26 · criteri ✓✓✓✓
+
+BASE 2018-22 107.9%/29.3% rapp 3.68 | 2023-26 147.2%/18.9% rapp 7.78
+Holm:
+  T1: p 0.3784 soglia 0.0250 · criteri ✗ → NON PASSA
+  T2: p 0.8160 soglia 0.0500 · criteri ✗ → NON PASSA

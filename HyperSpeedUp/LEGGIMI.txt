@@ -14,3 +14,9 @@ Prova 119 (griglia da sola, costi Lighter 0): node griglia-lighter-119.js . (2 s
 Ricerca 176 (fasi orso, con GPT, 3 dic): regole in regole-176.md; node orso-176.js (H1 rischio long dimezzato in orso, H2 short di ribasso anche in orso, H4 uscita a tempo; 9 s) e node orso-176b.js (H5 freno sulla discesa del conto). Nessuna passa. Ganci aggiunti alla copia: o.uscitaTempo, o.pyrMul, o.kelSRanche, B._eq/B._pkM; senza opzioni la copia dà gli stessi numeri.
 Ricerca 177 (perché da fine agosto 2026 il bot non guadagna, con GPT, 3 dic): regole-177.md; node laterale-177.js (A pausa dopo 3 stop, B filtro laterale ER30<0,20, C short con SMA50; 7 s). Nessuna passa. Round 2: D stop 2,5 ATR con volatilità BTC alta (node stop-177d.js): quasi nessun effetto, non passa. Gancio o.slMul.
 Ricerca 178 (short da crollo, con GPT, 3 dic): regole-178.md; node crollo-178.js (S1 Keltner 1h short senza filtro volatilità bassa, S2 Momentum 4h short; solo con BTC sotto la media 50 in discesa). Nessuna passa.
+
+Ricerca 179 (interruttore automatico, con GPT; regole-179.md scritte prima; interruttore-179.js, risultati-179.txt)
+- T1: short da crollo (S1) vero solo se i suoi short ombra degli ultimi 30 giorni sommano > 0R. 2018-22 rapp 4,05 (base 3,68) ma discesa 31%;
+  2023-26 rapp 5,92 (base 7,78); autunno 2026 −19,0% (uguale). L'ombra si accende in ritardo. NON PASSA (p 0,38).
+- T2: filtro laterale (ER30 < 0,20) acceso solo con i long degli ultimi 30 giorni sotto −5R. 2023-26 rapp 8,82 (base 7,78), autunno −15,7%,
+  ma 2018-22 rapp 3,57 (peggio) e CAGR −12 punti; filtro acceso solo 50 giorni in tutto. NON PASSA (p 0,82). Bot invariato.
