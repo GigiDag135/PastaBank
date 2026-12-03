@@ -214,7 +214,7 @@ function openAuto(B, strat, side, px, atr, t, o) {
   const coin = o.coin || "BTC", open = B.positions.filter(p => p.by === "bot");
   if (B.positions.some(p => (p.coin || "BTC") === coin)) return "c'è già una posizione su " + coin;
   if (open.length >= o.maxPos) return "già aperte " + o.maxPos + " posizioni (limite)";
-  const entry = px * (1 + side * o.slip), slD = strat.ex.sl * atr, slPct = slD / entry;
+  const entry = px * (1 + side * o.slip), slD = strat.ex.sl * atr, slM = o.slMul ? o.slMul(coin, t) : 1, slPct = slD * slM / entry;   // HyperSpeedUp 177-D: stop più largo, stesso rischio in $
   const lev = Math.max(1, Math.min(o.maxLev, Math.floor(1 / (slPct * 1.5 + o.mmr))));
   if (o.adapt) { const x = adaptRisk(B, o.adapt); o = Object.assign({}, o, { risk: x.risk, riskCap: x.cap }); }
   let riskAmt = B.balance * o.risk * (o.mul != null ? o.mul : 1);   // o.mul: modalità ribasso (long a metà)
@@ -226,7 +226,7 @@ function openAuto(B, strat, side, px, atr, t, o) {
   if (notional / lev > free * 0.95) notional = Math.max(0, free * 0.95 * lev);
   if (notional < o.minNotional) return "ordine sotto il minimo di " + o.minNotional + " $";
   const pos = { id: B.nextId++, by: "bot", coin, strat: strat.id, side, lev, entry, qty: notional / entry, margin: notional / lev, riskAmt,
-    sl: entry - side * slD, tp: strat.ex.rr ? entry + side * slD * strat.ex.rr : 0, liq: entry * (1 - side * (1 / lev - o.mmr)),
+    sl: entry - side * slD * slM, tp: strat.ex.rr ? entry + side * slD * strat.ex.rr : 0, liq: entry * (1 - side * (1 / lev - o.mmr)),
     slD, best: entry, trD: (strat.ex.tr || 0) * atr, beDone: false, ex: strat.ex, opened: t, feeIn: notional * fIn };
   B.positions.push(pos);
   return pos;

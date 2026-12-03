@@ -34,7 +34,7 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
 - 3 dic: ricerca 177 (con GPT): da fine ago 2026 −19% = ~25 stop long di fila nel laterale BTC 81-85k di ottobre + nessuno short nel crollo di novembre.
-  A pausa 7 g dopo 3 stop, B filtro laterale (ER30 < 0,20), C short con SMA50 in discesa: NESSUNA PASSA (A e B salvano l'autunno ma tagliano i grandi trend). Bot invariato.
+  A pausa 7 g dopo 3 stop, B filtro laterale (ER30 < 0,20), C short con SMA50 in discesa, D stop 2,5 ATR con volatilità alta: NESSUNA PASSA (A e B salvano l'autunno ma tagliano i grandi trend). Bot invariato.
 - 3 dic: ricerca 176 (HyperSpeedUp, fasi orso, con GPT; regole-176.md scritte prima). Orso = BTC < media 200 e media in discesa. Base: orso +43%/a (2018-22) e +62%/a (2023-26).
   H1 rischio long 0,4% in orso, H2 short di ribasso anche in orso, H4 uscita a tempo, H5 freno -15% dal massimo: NESSUNA PASSA (meno discesa ma rapporto peggiore). Bot invariato.
 - 2 dic: /minimo on|off (set.minUp, spento di partenza) in doOpen: entrate sotto 10 $ alzate a ~10,60 $ solo se il rischio resta ≤ rischio

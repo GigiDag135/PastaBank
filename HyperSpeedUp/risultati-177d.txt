@@ -1,0 +1,4 @@
+giorni con volatilità alta: 335
+2018-22: base 107.9%/29.3% rapp 3.68 | D 107.4%/29.3% rapp 3.66 (349 op) | costi×2 rapp 3.04 vs 3.05 · criteri ✗✓✓✗
+2023-26: base 147.2%/18.9% rapp 7.78 | D 147.2%/18.9% rapp 7.78 (271 op) | costi×2 rapp 6.12 vs 6.11 · dal 28 ago 2026: base -18.9% → -18.9% · criteri ✗✓✓✓
+p 0.7611 → D NON PASSA

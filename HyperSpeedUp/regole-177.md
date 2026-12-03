@@ -20,3 +20,9 @@ Due problemi: rotture false ripetute in un laterale dopo un forte rialzo; nessun
 5. Holm sulle 3 ipotesi: p < 0,05 (bootstrap a blocchi di 20 giorni sulla differenza dei rendimenti giornalieri).
 6. Il risultato non dipende da una sola operazione.
 Solo riportato: cosa sarebbe successo dal 28 ago 2026.
+
+## Round 2 (scritto prima dei numeri, proposta di GPT dopo che A, B, C non sono passate)
+- D · stop più largo quando il mercato è nervoso: volatilità BTC = ATR 14 giorni / prezzo (giornaliera, decisa alla chiusura, vale dal giorno dopo).
+  Se supera di almeno il 50% la sua mediana degli ultimi 180 giorni, le NUOVE operazioni hanno lo stop iniziale a 2,5 ATR invece di 2 (×1,25),
+  con la stessa perdita in $ allo stop (posizione più piccola). Pareggio, uscite parziali, PiramidBoost e tutto il resto invariati. Nessun allargamento dopo l'entrata.
+Passa con gli stessi criteri 1-4 e 6; test statistico: p < 0,05 (ipotesi unica del round).

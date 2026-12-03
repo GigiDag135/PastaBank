@@ -12,4 +12,4 @@ Prova 117 (walk-forward anno per anno 2021-26): node walkforward-117.js . (1 min
 Prova 118 (griglia con stop quando il bot è fermo): node griglia-118.js . (5 s). Non passa.
 Prova 119 (griglia da sola, costi Lighter 0): node griglia-lighter-119.js . (2 s). Non passa.
 Ricerca 176 (fasi orso, con GPT, 3 dic): regole in regole-176.md; node orso-176.js (H1 rischio long dimezzato in orso, H2 short di ribasso anche in orso, H4 uscita a tempo; 9 s) e node orso-176b.js (H5 freno sulla discesa del conto). Nessuna passa. Ganci aggiunti alla copia: o.uscitaTempo, o.pyrMul, o.kelSRanche, B._eq/B._pkM; senza opzioni la copia dà gli stessi numeri.
-Ricerca 177 (perché da fine agosto 2026 il bot non guadagna, con GPT, 3 dic): regole-177.md; node laterale-177.js (A pausa dopo 3 stop, B filtro laterale ER30<0,20, C short con SMA50; 7 s). Nessuna passa.
+Ricerca 177 (perché da fine agosto 2026 il bot non guadagna, con GPT, 3 dic): regole-177.md; node laterale-177.js (A pausa dopo 3 stop, B filtro laterale ER30<0,20, C short con SMA50; 7 s). Nessuna passa. Round 2: D stop 2,5 ATR con volatilità BTC alta (node stop-177d.js): quasi nessun effetto, non passa. Gancio o.slMul.
