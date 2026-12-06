@@ -33,6 +33,7 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 6 dic: caccia serale (Gigi): 3 idee a sera per HyperCrypto provate in HyperSpeedUp/caccia-desk.js contro il bot di oggi (buio fino al 2025-01, cassaforte dopo). Bot invariato: una CANDIDATA diventa proposta per Gigi. Istruzioni in Jeriko-OS/strategyhunter/caccia/PILOTA.md.
 - 3 dic: ricerca 179 (con GPT): interruttori automatici. T1 short da crollo solo se la sua ombra di 30 g è in guadagno, T2 filtro laterale solo con i long di 30 g sotto −5R.
   NESSUNA PASSA (T1 si accende tardi: autunno 2026 −19%; T2 aiuta nel 2023-26 ma peggiora il 2018-22). Bot invariato.
 - 3 dic: ricerca 178 (con GPT): gli short attuali (kelS/kelSR) hanno il filtro «volatilità bassa» e nei crolli si spengono. S1 Keltner 1h short senza filtro (con BTC < media 50 in discesa):
@@ -47,5 +48,3 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   discesa 43%, ETH/SOL peggio. Tema griglia chiuso.
 - 27 nov: ricerca 118 (griglia-118.js): griglia BTC con stop solo col bot fermo. NON PASSA: +33%/anno 2018-22 ma +2% 2023-26 (−4% a taker);
   insieme al bot peggiora il rapporto nel 2023-26. Bot invariato.
-- 27 nov: ricerca 117 (walkforward-117.js): parametri scelti ogni anno sui 3 anni prima → efficienza 58-59%, 56-60%/anno nel 2021-26,
-  2022 −6/−7%. Parametri di oggi vicini a quelli scelti, solo più fortunati nel 2022-26. Bot invariato.

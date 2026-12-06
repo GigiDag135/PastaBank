@@ -20,3 +20,5 @@ Ricerca 179 (interruttore automatico, con GPT; regole-179.md scritte prima; inte
   2023-26 rapp 5,92 (base 7,78); autunno 2026 −19,0% (uguale). L'ombra si accende in ritardo. NON PASSA (p 0,38).
 - T2: filtro laterale (ER30 < 0,20) acceso solo con i long degli ultimi 30 giorni sotto −5R. 2023-26 rapp 8,82 (base 7,78), autunno −15,7%,
   ma 2018-22 rapp 3,57 (peggio) e CAGR −12 punti; filtro acceso solo 50 giorni in tutto. NON PASSA (p 0,82). Bot invariato.
+
+Caccia sui desk (6 dic 2026, Gigi: ogni sera 3 idee per HyperCrypto): node caccia-desk.js caccia/xNNN.js <Jeriko-OS/strategyhunter/caccia>. Regole in testa al file e in Jeriko-OS/strategyhunter/caccia/PILOTA.md. x000_prova.js = controllo (rischio 0,8% = bot). Il bot vero non si tocca.
