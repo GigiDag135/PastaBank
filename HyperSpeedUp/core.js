@@ -326,7 +326,7 @@ function pyrBar(B, c, C, i, o, py) {
     const px = C.o[i + 1] * (1 + P.side * o.slip), stop = pyrStop(P, n, py);
     if (P.side > 0 ? px <= stop : px >= stop) continue;     // il prezzo è già tornato sotto lo stop delle aggiunte
     let qty = (P.qty0 || P.qty) * py.size;
-    if (o.pyrMul) qty *= o.pyrMul(B);   // HyperSpeedUp 176-H5: facoltativo
+    if (o.pyrMul) qty *= o.pyrMul(B, P);   // HyperSpeedUp 176-H5: facoltativo (P = posizione madre, caccia x009)
     const free = B.balance - B.positions.reduce((a, p) => a + p.margin, 0);
     if (qty * px / P.lev > free * 0.95) qty = Math.max(0, free * 0.95 * P.lev / px);
     if (qty * px < o.minNotional) continue;

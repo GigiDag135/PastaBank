@@ -1,7 +1,7 @@
 // Diagnosi HyperCrypto per la caccia: dove perde il bot di oggi (copia in bot.js). Uso: node caccia/diagnosi.js  (solo lettura)
 "use strict";
 const X = require("../bot.js"), DAY = X.DAY, D = X.Dd.BTC;
-const A = Date.parse("2018-04-01"), FINE = X.FULL.BTC.t[X.FULL.BTC.t.length - 1];
+const A = Date.parse("2018-04-01"), FINE = Date.parse("2025-01-01");   // diagnosi SOLO prima della cassaforte (dal 6 dic sera)
 const z = X.prova(A, FINE), H = z.H, T = z.tutte;
 console.log(`bot 2018-04 → fine: ${z.cagr.toFixed(0)}%/a, discesa ${z.mdd.toFixed(1)}%, rapporto ${z.mar.toFixed(2)}, ${H.length} entrate (+${T.length - H.length} piramide)`);
 const riga = (k, a) => { const s = a.reduce((x, y) => x + y.r, 0), w = a.filter(x => x.r > 0).length; return `- ${k}: n ${a.length}, R medio ${(s / a.length).toFixed(2)}, somma ${s.toFixed(1)}R, vinte ${(100 * w / a.length).toFixed(0)}%`; };
@@ -32,3 +32,15 @@ const r = Object.entries(mm).map(([k, v]) => [k, (v[1] / v[0] - 1) * 100]).sort(
 console.log("\n## mesi peggiori", r.slice(0, 10).map(x => `${x[0]} ${x[1].toFixed(1)}%`).join(", "));
 let pk = 0, st = 0; const dd = {}; for (const [t, v] of z.curve) { if (v >= pk) { pk = v; st = t; } else { const q = 1 - v / pk; if (!dd[st] || dd[st][0] < q) dd[st] = [q, t]; } }
 console.log("## discese peggiori", Object.entries(dd).sort((a, b) => b[1][0] - a[1][0]).slice(0, 6).map(([a, [q, t]]) => `${new Date(+a).toISOString().slice(0, 10)}→${new Date(t).toISOString().slice(0, 10)} −${(100 * q).toFixed(1)}%`).join("; "));
+// ---- dimensioni in più (6 dic, terza corsa), solo prima del 2025-01 ----
+grp("strategia × lato", x => x.strat + (x.side > 0 ? " long" : " short"));
+grp("ora UTC d'entrata (blocchi 6h)", x => String(Math.floor(new Date(x.opened).getUTCHours() / 6) * 6).padStart(2, "0"));
+grp("leva usata (stop stretto = leva alta)", x => x.lev >= 30 ? "c ≥30" : x.lev >= 15 ? "b 15-29" : "a <15");
+grp("strategia × regime", x => x.strat + " " + reg(x.opened).split("-")[0]);
+const posAperte = x => H.filter(y => y !== x && y.opened < x.opened && y.closed > x.opened).length;
+grp("altre posizioni aperte all'entrata", x => String(Math.min(posAperte(x), 3)));
+const mos = (c, t, n) => { const Dc = X.Dd[c]; let lo = 0, hi = Dc.t.length - 1, j = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (Dc.t[m] + DAY <= t) { j = m; lo = m + 1; } else hi = m - 1; } return j >= n ? (Dc.c[j] / Dc.c[j - n] - 1) * 100 : null; };
+grp("long: rendimento della moneta nei 7 giorni prima", x => { const m = mos(x.coin, x.opened, 7); return m == null ? "?" : m < 0 ? "a <0" : m < 5 ? "b 0-5" : m < 15 ? "c 5-15" : "d >15"; }, H.filter(x => x.side > 0));
+grp("long: rendimento della moneta nei 90 giorni prima", x => { const m = mos(x.coin, x.opened, 90); return m == null ? "?" : m < 0 ? "a <0" : m < 30 ? "b 0-30" : m < 80 ? "c 30-80" : "d >80"; }, H.filter(x => x.side > 0));
+grp("piramide: esito secondo la strategia", x => x.strat, T.filter(x => x.by === "piramide"));
+grp("stop: quanto è durata", x => { const h = (x.closed - x.opened) / 3600000; return h < 4 ? "a <4h" : h < 12 ? "b 4-12h" : h < 48 ? "c 12-48h" : "d >48h"; }, H.filter(x => x.why === "Stop loss"));
