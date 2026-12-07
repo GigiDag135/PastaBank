@@ -1,7 +1,10 @@
 // Diagnosi HyperCrypto per la caccia: dove perde il bot di oggi (copia in bot.js). Uso: node caccia/diagnosi.js  (solo lettura)
 "use strict";
 const X = require("../bot.js"), DAY = X.DAY, D = X.Dd.BTC;
-const A = Date.parse("2018-04-01"), FINE = Date.parse("2025-01-01");   // diagnosi SOLO prima della cassaforte (dal 6 dic sera)
+// Fino a dove: DIAG_FINO (AAAA-MM-GG), che il motore prende dal troncone di DIAGNOSI del gate 2.1 (Jeriko-OS caccia/gate.py --tronconi).
+// Senza DIAG_FINO resta il 2025-01-01 di prima, che però cade dentro la PROVA del gate (2020-24): usarlo solo per confronto.
+const A = Date.parse("2018-04-01"), FINE = Date.parse(process.env.DIAG_FINO || "2025-01-01");
+if (!process.env.DIAG_FINO) console.log("ATTENZIONE: DIAG_FINO mancante, diagnosi fino al 2025 (dentro la prova del gate)"); else console.log("diagnosi fino al", process.env.DIAG_FINO);
 const z = X.prova(A, FINE), H = z.H, T = z.tutte;
 console.log(`bot 2018-04 → fine: ${z.cagr.toFixed(0)}%/a, discesa ${z.mdd.toFixed(1)}%, rapporto ${z.mar.toFixed(2)}, ${H.length} entrate (+${T.length - H.length} piramide)`);
 const riga = (k, a) => { const s = a.reduce((x, y) => x + y.r, 0), w = a.filter(x => x.r > 0).length; return `- ${k}: n ${a.length}, R medio ${(s / a.length).toFixed(2)}, somma ${s.toFixed(1)}R, vinte ${(100 * w / a.length).toFixed(0)}%`; };

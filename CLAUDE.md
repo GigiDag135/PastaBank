@@ -33,6 +33,7 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 7 dic sera: HyperSpeedUp/caccia/diagnosi.js legge DIAG_FINO (troncone di diagnosi del gate 2.1, lo passa il motore di ricerca di Jeriko-OS); senza resta il 2025-01 di prima con un avviso. Bot invariato.
 - 7 dic sera: confronto dei metodi della caccia (Gigi): HyperSpeedUp/caccia/retro/ (177 A-D, 178 S1-S2 con le regole di allora) e CACCIA_SOLO_SERIE in caccia-desk.js (scrive le serie senza giudicare). Resoconto in Jeriko-OS/strategyhunter/caccia/confronto/. Bot invariato.
 - 6 dic sera: anti-fortuna nella caccia (Gigi): HyperSpeedUp/antifortuna.js (Deflated Sharpe + PBO, copia uguale di Jeriko-OS/strategyhunter/caccia/antifortuna.py) usato da caccia-desk.js prima della cassaforte. Bot invariato.
 - 6 dic: caccia serale (Gigi): 3 idee a sera per HyperCrypto provate in HyperSpeedUp/caccia-desk.js contro il bot di oggi (buio fino al 2025-01, cassaforte dopo). Bot invariato: una CANDIDATA diventa proposta per Gigi. Istruzioni in Jeriko-OS/strategyhunter/caccia/PILOTA.md.
@@ -46,5 +47,3 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   H1 rischio long 0,4% in orso, H2 short di ribasso anche in orso, H4 uscita a tempo, H5 freno -15% dal massimo: NESSUNA PASSA (meno discesa ma rapporto peggiore). Bot invariato.
 - 2 dic: /minimo on|off (set.minUp, spento di partenza) in doOpen: entrate sotto 10 $ alzate a ~10,60 $ solo se il rischio resta ≤ rischio
   normale del conto, tetto libero e margine; non per PiramidBoost. Nato da Pippo (92 $) che saltava SOL il 1° dic in modalità ribasso.
-- 27 nov: ricerca 119 (griglia-lighter-119.js): griglia da sola, commissioni 0 come Lighter. NON PASSA: BTC −1,5%/anno 2023-26 con
-  discesa 43%, ETH/SOL peggio. Tema griglia chiuso.
