@@ -4,8 +4,8 @@
 //   REGOLE (scritte prima), GRIGLIA: {k: [..]} (max 24 combinazioni), opzioni: (p, X) => o }
 //   o = ganci di prova() in bot.js (strats, opt, gate, mul, extra, extras, coins, uscitaTempo, pyrMul, slMul, ...); X = require("./bot.js").
 // Qui si simula soltanto: rendimenti giornalieri a costi normali e doppi + turnover, dal 2018-04 alla fine dei dati, per il bot e per ogni combinazione.
-// Il giudizio lo dà UN SOLO giudice per tutti i desk: Jeriko-OS/strategyhunter/caccia/gate.py (tronconi diagnosi/prova/cassaforte, costi ×2,
-// soglie di effetto, criterio di morte, Deflated Sharpe col conteggio globale, PBO, un tocco di cassaforte; registro_tentativi.jsonl).
+// Il giudizio lo dà UN SOLO giudice per tutti i desk: Jeriko-OS/strategyhunter/caccia/gate.py, versione 2.1 (tronconi diagnosi ≤2019 / prova 2020-24 / cassaforte, costi ×2 a bot e variante, t della differenza,
+// soglie di effetto, criterio di morte, Deflated Sharpe della curva col conteggio del trimestre, PBO, un tocco di cassaforte; registro_tentativi.jsonl).
 // Costi per venue (Hyperliquid, scaglione base): taker 0,045% a lato, slittamento 0,01%, funding 0,01% ogni 8 ore (DEFAULTS di core.js); stress = tutto ×2.
 "use strict";
 const fs = require("fs"), path = require("path"), os = require("os"), crypto = require("crypto"), { execFileSync } = require("child_process");
