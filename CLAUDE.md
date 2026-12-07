@@ -33,6 +33,7 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 7 dic sera: confronto dei metodi della caccia (Gigi): HyperSpeedUp/caccia/retro/ (177 A-D, 178 S1-S2 con le regole di allora) e CACCIA_SOLO_SERIE in caccia-desk.js (scrive le serie senza giudicare). Resoconto in Jeriko-OS/strategyhunter/caccia/confronto/. Bot invariato.
 - 6 dic sera: anti-fortuna nella caccia (Gigi): HyperSpeedUp/antifortuna.js (Deflated Sharpe + PBO, copia uguale di Jeriko-OS/strategyhunter/caccia/antifortuna.py) usato da caccia-desk.js prima della cassaforte. Bot invariato.
 - 6 dic: caccia serale (Gigi): 3 idee a sera per HyperCrypto provate in HyperSpeedUp/caccia-desk.js contro il bot di oggi (buio fino al 2025-01, cassaforte dopo). Bot invariato: una CANDIDATA diventa proposta per Gigi. Istruzioni in Jeriko-OS/strategyhunter/caccia/PILOTA.md.
 - 3 dic: ricerca 179 (con GPT): interruttori automatici. T1 short da crollo solo se la sua ombra di 30 g è in guadagno, T2 filtro laterale solo con i long di 30 g sotto −5R.

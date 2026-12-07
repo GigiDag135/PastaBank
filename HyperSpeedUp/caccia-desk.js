@@ -27,11 +27,13 @@ const meta = { NOME: V.NOME, IDEA: V.IDEA, IPOTESI: V.IPOTESI, FAMIGLIA: V.FAMIG
 const tmp = path.join(os.tmpdir(), "caccia-hc-" + process.pid + ".json");
 fs.writeFileSync(tmp, JSON.stringify(meta));
 const rif = JSON.parse(execFileSync("python3", ["-I", path.join(cartJ, "gate.py"), "--scheda", tmp, "hypercrypto"], { encoding: "utf8" })).rifiuto;
-if (rif) { console.log(`- **HyperCrypto · ${V.NOME || nome}** · RIFIUTATA prima della prova: ${rif}`); process.exit(0); }
+const SOLO = process.env.CACCIA_SOLO_SERIE;   // confronto dei metodi: scrive solo le serie in questo file, senza giudicare
+if (rif && !SOLO) { console.log(`- **HyperCrypto · ${V.NOME || nome}** · RIFIUTATA prima della prova: ${rif}`); process.exit(0); }
 const combos = comb(V.GRIGLIA).map(p => { try { return serie(V.opzioni(p, X), p); } catch (e) { console.error(e.stack); return null; } });
 const hc = crypto.createHash("sha1").update(fs.readFileSync(fileV)).digest("hex").slice(0, 12);
 const hd = crypto.createHash("sha1").update(["BTC", "ETH", "SOL"].map(c => c + X.FULL[c].t.length + ":" + X.FULL[c].t[X.FULL[c].t.length - 1]).join("|")).digest("hex").slice(0, 12);
 fs.writeFileSync(tmp, JSON.stringify({ desk: "hypercrypto", nome_desk: "HyperCrypto", file: nome, hash_codice: hc, hash_dati: hd, meta, freq: "g", misura_sel: "rapporto",
   base: serie({}, null), combos }));
+if (SOLO) { fs.renameSync(tmp, SOLO); process.exit(0); }
 process.stdout.write(execFileSync("python3", ["-I", path.join(cartJ, "gate.py"), tmp], { encoding: "utf8", env: process.env }));
 fs.unlinkSync(tmp);
