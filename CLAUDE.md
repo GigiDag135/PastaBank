@@ -33,6 +33,7 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
   se li cambi, cambiali in tutti e due. Ricerche 044-047 nella cartella research del Mac.
 
 ## Ultime modifiche (al massimo 10 righe, togli le più vecchie)
+- 8 dic: ricerca 196 (Gigi): HyperSpeedUp/caccia/x015_premio_coinbase.js (rischio × k alle entrate contro il premio Coinbase, legge SH_DATI/derivati). NON PASSA (peggio del bot già in diagnosi). Resoconto in Jeriko-OS/strategyhunter/ricerche/196-premio-coinbase-filtro/. Bot invariato.
 - 7 dic: ricerca straordinaria 192 (Gigi, grande campagna): HyperSpeedUp/caccia/x014_rischio_strategia.js e campagna/dump-diagnosi.js (operazioni del troncone di diagnosi). x013 (motore lento accanto a HC) e x014: NESSUNA PASSA. Resoconto in Jeriko-OS/strategyhunter/ricerche/192-grande-campagna/. Bot invariato.
 - 7 dic sera: HyperSpeedUp/caccia/diagnosi.js legge DIAG_FINO (troncone di diagnosi del gate 2.1, lo passa il motore di ricerca di Jeriko-OS); senza resta il 2025-01 di prima con un avviso. Bot invariato.
 - 7 dic sera: confronto dei metodi della caccia (Gigi): HyperSpeedUp/caccia/retro/ (177 A-D, 178 S1-S2 con le regole di allora) e CACCIA_SOLO_SERIE in caccia-desk.js (scrive le serie senza giudicare). Resoconto in Jeriko-OS/strategyhunter/caccia/confronto/. Bot invariato.
@@ -42,4 +43,3 @@ Leggilo all'inizio di ogni sessione. Aggiornalo alla fine (ultima sezione). Tien
 - 3 dic: ricerca 178 (con GPT): gli short attuali (kelS/kelSR) hanno il filtro «volatilità bassa» e nei crolli si spengono. S1 Keltner 1h short senza filtro (con BTC < media 50 in discesa):
 - 3 dic: ricerca 177 (con GPT): da fine ago 2026 −19% = ~25 stop long di fila nel laterale BTC 81-85k di ottobre + nessuno short nel crollo di novembre.
 - 3 dic: ricerca 176 (HyperSpeedUp, fasi orso, con GPT; regole-176.md scritte prima). Orso = BTC < media 200 e media in discesa. Base: orso +43%/a (2018-22) e +62%/a (2023-26).
-- 2 dic: /minimo on|off (set.minUp, spento di partenza) in doOpen: entrate sotto 10 $ alzate a ~10,60 $ solo se il rischio resta ≤ rischio
